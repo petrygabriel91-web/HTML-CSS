@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>links</title>
+    <style>
+
+        /* SELETORES PERSONALIZADOS
+           # = id
+           . = class
+           : = pseudo-class
+           :: = pseudo-element
+           > = children        
+        */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a {
+            color: red;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:visited {
+            color: darkred;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: black;
+        }
+
+        a:active {
+            color: ye;
+        }
+
+        .especial {
+            background-color: rgb(226, 161, 161);
+        }
+
+        .especial.especial::before {
+            content: '»';
+        }
+
+        .especial::after {
+            content: '«';
+        }
+    </style>
+</head>
+<body>
+    <h1>Personalizando GitHub</h1>
+    <ul>
+        <li><a href="https://github.com/gustavoguanabara/html-css/blob/master/aulas-pdf/15%20-Seletores%20personalizados.pdf">Repositório GitHub</a></li>
+        <li><a href="https://www.youtube.com/watch?v=vMlrcOVr7po&list=PLHz_AreHm4dlUpEXkY1AyVLQGcpSgVF8s&index=22" class="especial">Canal do Youtube</a></li>
+        <li><a href="youtube.com/redirect?event=video_description&redir_token=QUlxb01IWkdFVUd5UUhaQ2c0VUlVM1NKRjY4VXxBSTVJdTV2X2lJbElYOFF4ZGpQLU44R3dQak9taHA5TF9EeWwxN0tobWlVY2ZHY2RfYW0ybTYwUlUtd3JpQVkxMm9NZUlpNnAxVEhrTnFNR1FvR3NNTmZKT190SFk1UklrMVFO&q=https%3A%2F%2Fwww.cursoemvideo.com%2Fapoie&v=vMlrcOVr7po" class="especial">Site do CursoemVideo</a></li>
+    </ul>
+</body>
+</html>

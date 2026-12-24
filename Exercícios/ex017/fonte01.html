@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes em CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+
+            /* 
+            Medidas Abosolutas
+            cm, mm, in, px, pt, pc
+            
+            Medidas Relativas
+            em, ex, rem, vw, vh, %
+            16px geralmente = 1em
+            */
+            font-size: 1em;
+        }
+
+        h1 {
+            
+                /* shorthanc font
+                - font-style -> font-weight -> font-size - font-family
+
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 3m;
+                font-weight:bolder;
+                font-style: italic; 
+                */
+                font: italic bolder 3em arial, sans-serif
+        }
+
+        h2 {
+           font: bold 2em Arial, sans-serif; 
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Trabalhando com fontes</h1>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Commodi voluptatum doloremque sapiente numquam eaque, alias ut. Voluptate cumque officia modi quo sed, voluptates perspiciatis architecto, sequi eligendi totam beatae quae.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, voluptatem saepe quas laboriosam reprehenderit inventore culpa minus odit, nisi fugiat nemo perspiciatis iste incidunt. Quam, alias. Dolorem impedit sapiente explicabo!</p>
+    <h2>Subtítulo do exercício</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic iste at repellat quia ipsa, qui illum soluta rem dolor ea, eos harum obcaecati quibusdam dolore ducimus doloremque reprehenderit eius cupiditate.</p>
+</body>
+</html>

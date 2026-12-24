@@ -1,0 +1,34 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Upright:wght@300;400;500;600;700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Shadows+Into+Light&family=Simonetta:ital,wght@0,400;0,900;1,400;1,900&display=swap');
+
+body {
+    background-image: linear-gradient(to right, red, blue);
+    font-family: 'Shadows Into Light';
+}
+
+.pagina1 {
+    width: 600px;
+    padding: 10px;
+    margin: auto;
+    box-shadow: 10px 10px 10px 10px ;
+    border-radius: 20px;
+}
+
+.pagina2 {
+    width: 900px;
+    margin: auto;
+    border-radius: 2em;
+    padding: 3em;
+    background-color: white;
+}
+
+iframe {
+    padding: 30px;
+}
+
+
+h1, h2 {
+    text-align: center;
+    text-shadow: 2px 2px rgb(221, 173, 17);
+    color: rgb(137, 232, 11);
+}
